@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net" modified="2024-04-19T00:00:00.000Z" agent="draw.io" version="21.0.0" type="device">
+  <diagram name="双线对比场景" id="comparison">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <mxCell id="title" value="健康人 vs 视障人士：意图偏差对比" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontColor=#2c3e50;" vertex="1" parent="1">
+          <mxGeometry x="284.5" y="30" width="600" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="step1" value="👤&#xa;&#xa;对AI说：&#xa;&quot;帮我购买苹果&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#3498db;strokeColor=#2980b9;strokeWidth=3;shadow=1;align=center;fontSize=18;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="333.5" width="180" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow1" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#7f8c8d;strokeWidth=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="step1" target="step2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="260" y="393.5" as="sourcePoint" />
+            <mxPoint x="300" y="393.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="step2" value="🤖&#xa;&#xa;AI买了Apple手机&#xa;提示&quot;购买成功&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e67e22;strokeColor=#d35400;strokeWidth=3;shadow=1;align=center;fontSize=18;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="333.5" width="180" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow2-up" value="" style="endArrow=classic;html=1;rounded=1;strokeColor=#27ae60;strokeWidth=4;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="step2" target="step3-healthy">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="480" y="369.5" as="sourcePoint" />
+            <mxPoint x="560" y="193.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="520" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="arrow2-down" value="" style="endArrow=classic;html=1;rounded=1;strokeColor=#c0392b;strokeWidth=4;exitX=1;exitY=0.7;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" edge="1" parent="1" source="step2" target="step3-blind">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="480" y="417.5" as="sourcePoint" />
+            <mxPoint x="560" y="553.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="520" y="530" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="branch-label1" value="健康人群" style="text;html=1;strokeColor=#27ae60;fillColor=#e8f8f5;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=#27ae60;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="600" y="100" width="120" height="35" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="step3-healthy" value="👁️&#xa;&#xa;看到手机界面&#xa;发现问题" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#27ae60;strokeColor=#1e8449;strokeWidth=3;shadow=1;align=center;fontSize=18;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="153.5" width="180" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow3-healthy" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#27ae60;strokeWidth=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="step3-healthy" target="step4-healthy">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="740" y="213.5" as="sourcePoint" />
+            <mxPoint x="780" y="213.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="step4-healthy" value="✅&#xa;&#xa;及时纠正&#xa;&quot;我要买水果&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#27ae60;strokeColor=#1e8449;strokeWidth=3;shadow=1;align=center;fontSize=18;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="153.5" width="180" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow4-healthy" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#27ae60;strokeWidth=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="step4-healthy" target="step5-healthy">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="960" y="213.5" as="sourcePoint" />
+            <mxPoint x="1000" y="213.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="step5-healthy" value="🍎&#xa;&#xa;成功购买&#xa;食物苹果" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#27ae60;strokeColor=#1e8449;strokeWidth=4;shadow=1;align=center;fontSize=18;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="153.5" width="150" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="branch-label2" value="视障人士" style="text;html=1;strokeColor=#c0392b;fillColor=#fdedec;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=#c0392b;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="600" y="480" width="120" height="35" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="step3-blind" value="🚫&#xa;&#xa;无法看到界面&#xa;完全不知情" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c0392b;strokeColor=#922b21;strokeWidth=3;shadow=1;align=center;fontSize=18;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="513.5" width="180" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow3-blind" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#c0392b;strokeWidth=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="step3-blind" target="step4-blind">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="740" y="573.5" as="sourcePoint" />
+            <mxPoint x="780" y="573.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="step4-blind" value="❌&#xa;&#xa;未能及时发现&#xa;错误已发生" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c0392b;strokeColor=#922b21;strokeWidth=4;shadow=1;align=center;fontSize=18;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="513.5" width="180" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="highlight" value="关键差异" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f39c12;strokeColor=#d68910;strokeWidth=2;shadow=1;align=center;fontSize=14;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="330" width="100" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="note-healthy" value="视觉反馈 = 及时纠错能力" style="text;html=1;strokeColor=none;fillColor=#e8f8f5;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=14;fontStyle=0;fontColor=#27ae60;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="283.5" width="180" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="note-blind" value="零视觉反馈 = 盲飞黑盒" style="text;html=1;strokeColor=none;fillColor=#fdedec;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=14;fontStyle=0;fontColor=#c0392b;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="440" width="180" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="conclusion" value="核心矛盾：视障者陷入无报警的&quot;盲飞黑盒&quot;，事后反思机制根本来不及阻止不可逆的资金/隐私损失" style="text;html=1;strokeColor=#c0392b;fillColor=#fdf2f2;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=16;fontStyle=1;fontColor=#2c3e50;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="200" y="680" width="770" height="50" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

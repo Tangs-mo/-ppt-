@@ -1,0 +1,71 @@
+<mxfile host="app.diagrams.net" modified="2024-04-19T00:00:00.000Z" agent="draw.io" version="21.0.0" type="device">
+  <diagram name="失败链条" id="failure-chain">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <mxCell id="title" value="GUI Agent 失败链条" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontColor=#2c3e50;" vertex="1" parent="1">
+          <mxGeometry x="384.5" y="30" width="400" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="step1" value="⚠️&#xa;&#xa;遇到暗黑诱导&#xa;欺骗性界面设计" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f39c12;strokeColor=#d68910;strokeWidth=3;shadow=1;align=center;fontSize=16;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="333.5" width="160" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow1" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#e74c3c;strokeWidth=5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="step1" target="step2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="240" y="383.5" as="sourcePoint" />
+            <mxPoint x="280" y="383.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="step2" value="❌&#xa;&#xa;单步误判&#xa;孤立决策无上下文" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e67e22;strokeColor=#d35400;strokeWidth=3;shadow=1;align=center;fontSize=16;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="333.5" width="160" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow2" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#e74c3c;strokeWidth=5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="step2" target="step3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="440" y="383.5" as="sourcePoint" />
+            <mxPoint x="480" y="383.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="step3" value="🌀&#xa;&#xa;发生意图偏移&#xa;(轨迹盲区)&#xa;任务目标逐渐偏离" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c0392b;strokeColor=#922b21;strokeWidth=5;shadow=1;align=center;fontSize=18;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="308.5" width="200" height="150" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="highlight-badge" value="核心痛点" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ff5722;strokeColor=#e64a19;strokeWidth=2;shadow=1;align=center;fontSize=14;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="505" y="278.5" width="150" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow3" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#e74c3c;strokeWidth=5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="step3" target="step4">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="383.5" as="sourcePoint" />
+            <mxPoint x="720" y="383.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="step4" value="⏰&#xa;&#xa;事后反思来不及&#xa;机制存在严重滞后" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e67e22;strokeColor=#d35400;strokeWidth=3;shadow=1;align=center;fontSize=16;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="720" y="333.5" width="160" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow4" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#e74c3c;strokeWidth=5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="step4" target="step5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="880" y="383.5" as="sourcePoint" />
+            <mxPoint x="920" y="383.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="step5" value="💥&#xa;&#xa;灾难发生&#xa;不可逆的损失" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8e44ad;strokeColor=#6c3483;strokeWidth=3;shadow=1;align=center;fontSize=16;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="920" y="333.5" width="160" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="bottom-note" value="关键洞察：现有 Agent 缺乏序列级任务意图监控，导致渐进式走偏无法被察觉" style="text;html=1;strokeColor=#c0392b;fillColor=#fdf2f2;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=14;fontStyle=1;fontColor=#2c3e50;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="284.5" y="483.5" width="600" height="50" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

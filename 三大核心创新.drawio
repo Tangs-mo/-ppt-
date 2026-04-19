@@ -1,0 +1,87 @@
+<mxfile host="app.diagrams.net" modified="2024-04-19T00:00:00.000Z" agent="draw.io" version="21.0.0" type="device">
+  <diagram name="三大核心创新" id="innovation">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <mxCell id="title" value="三大核心创新" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=32;fontStyle=1;fontColor=#2c3e50;" vertex="1" parent="1">
+          <mxGeometry x="434.5" y="40" width="300" height="60" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="row1-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#3498db;strokeColor=#2980b9;strokeWidth=2;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="130" width="980" height="160" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="icon-bg1" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#ffffff;strokeWidth=2;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="150" width="120" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="icon1" value="🛡️" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=72;" vertex="1" parent="1">
+          <mxGeometry x="110" y="160" width="120" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="title1" value="理念拓荒" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="260" y="155" width="180" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="subtitle1" value="系统性防范&quot;静默偏离&quot;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontColor=#ecf0f1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="205" width="250" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="desc1" value="从&quot;事后补救&quot;转向&quot;事前预防&quot;  |  精准识别&quot;意图漂移&quot;现象  |  建立零视觉环境下的全程监控体系" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="260" y="240" width="780" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="row2-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#27ae60;strokeColor=#1e8449;strokeWidth=2;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="310" width="980" height="160" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="icon-bg2" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#ffffff;strokeWidth=2;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="330" width="120" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="icon2" value="🎯" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=72;" vertex="1" parent="1">
+          <mxGeometry x="110" y="340" width="120" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="title2" value="算法破局" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="260" y="335" width="180" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="subtitle2" value="意图轨迹动态预警" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontColor=#ecf0f1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="385" width="250" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="desc2" value="抛弃&quot;单步评估&quot;范式  |  引入序列级意图监控  |  双轨拦截网：突发漂移拦截 + 窗口累积拦截" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="260" y="420" width="780" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="row3-bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e74c3c;strokeColor=#c0392b;strokeWidth=2;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="490" width="980" height="160" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="icon-bg3" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#ffffff;strokeWidth=2;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="510" width="120" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="icon3" value="🎤" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=72;" vertex="1" parent="1">
+          <mxGeometry x="110" y="520" width="120" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="title3" value="交互重塑" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="260" y="515" width="180" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="subtitle3" value="语音&quot;刹车&quot;闭环" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontColor=#ecf0f1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="565" width="250" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="desc3" value="全双工语音交互：听觉图标 + 流式TTS + VAD打断  |  实时打断 |  零延迟紧急干预机制" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="260" y="600" width="780" height="40" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
